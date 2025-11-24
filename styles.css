@@ -1,0 +1,399 @@
+/* ==========================================================================
+   Preloader start
+   ========================================================================== */
+#preloader{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: white url("rainbow-paint-preloader.svg") no-repeat center center;
+    z-index: 9999;
+}
+
+
+/* ==========================================================================
+   Preloader end
+   ========================================================================== */
+
+/* ==========================================================================
+   Navigation Bar start
+   ========================================================================== */
+
+nav a{
+    font-size: 25px;
+    color: #000000;
+    margin-left: 40px;
+    font-weight: 500;
+    transition-duration: 0.3s;
+    transition-delay:0.2s;
+    transition-timing-function: ease;
+    border-bottom-width: 3px;
+    border-bottom-style:solid; 
+    border-bottom-color: transparent;
+}
+
+nav a:hover,
+nav a.active{
+    color:#FD8CAA;
+    border-bottom: 3px solid #FD8CAA ;
+
+}
+/* ==========================================================================
+   Navigation Bar end
+   ========================================================================== */
+
+/* ==========================================================================
+   Home start
+   ========================================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration: none;
+
+}
+
+html{
+    height:100%;    
+    background-image: linear-gradient( to bottom right, #F7CD67, #2098A6, #FD8CAA);
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+    font-size: 70%;
+}
+
+body{
+    width:100%;
+    height:100vh;
+}
+
+header{
+    margin-top: 20px;
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding: 20px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    z-index: 100;
+}
+
+
+.logo{
+    font-size: 25px;
+    color: #f0517b;
+    font-weight: 800;
+    cursor:pointer;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+}
+
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+section{
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.home{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home .home-content{
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin:50px;
+}
+
+span{
+    color: #FD8CAA;
+}
+
+.home .home-content h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+
+.home-img{
+    border-radius: 50%;
+
+}
+
+.home-img img{
+    position: relative;
+    width:32vw;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.social-media a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width:4rem;
+    height: 4rem;
+    background-color: transparent;
+    border-width: 0.2rem;
+    border-style: solid;
+    border-color:#FD8CAA;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-right: 15px;
+    margin-left:15px;
+    margin-bottom: 30px;
+    transition-duration:0.3s;
+    transition-timing-function: ease;
+    color: #FD8CAA;
+}
+
+
+.social-media a:hover{
+    color: black;
+    transform: scale(1.3);
+    transform:translateY(-5px);
+}
+
+.button{
+    display: inline-block;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-top:10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #2098A6;
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color:#FD8CAA;
+    font-weight: 600;
+    border: 2px solid #FD8CAA;
+    transition: 0.3 ease;
+    cursor:pointer;
+
+}
+
+.button:hover{
+    background-color: black;
+    box-shadow:0 0 25px #d92b59;
+}
+
+/* ==========================================================================
+   Home end
+   ========================================================================== */
+
+/* ==========================================================================
+   About start
+   ========================================================================== */
+.about{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    justify-items: center;
+    margin:50px;
+}
+
+.about .about-content{
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin:20px;
+}
+
+.about-img img{
+    position:relative;
+    padding-bottom: 30px;
+    width: 300px;
+    height:400px;
+    border-radius: 50%;
+}
+
+.about-content h2{
+    font-size: 60px;
+}
+
+.about-content h4{
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-top:15px; 
+    margin-right:0px;
+    margin-left:0px;
+    margin-bottom: 30px;
+}
+
+.about-content p{
+    font-size:20px;
+    line-height: 1.4;
+    margin-bottom:40px;
+}
+
+
+/* ==========================================================================
+   About end
+   ========================================================================== */
+
+/* ==========================================================================
+   Projects start
+   ========================================================================== */
+
+.projects-text{
+    margin:50px;
+}
+
+
+.projects-text h2{
+    font-size: 60px;
+    line-height: 1;
+    text-align: center;
+}
+
+.projects-content{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+}
+
+.row{
+    position:relative;
+    border-radius: 8px;
+    cursor: pointer;
+    display:flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    margin:40px;
+    padding:20px;
+
+}
+
+.row img{
+    width: 400px;
+    height:400px;
+    padding:20px;
+    border-radius: 8px;
+}
+
+
+
+/* ==========================================================================
+   Projects end
+   ========================================================================== */
+
+
+
+/* ==========================================================================
+   Hobbies start
+   ========================================================================== */
+
+.hobbies-content h2{
+    font-size: 60px;
+    line-height: 1;
+    text-align: center;
+    padding:50px;
+}
+
+
+#hobbies{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel{
+    width: 100%;
+    height: 50vh;
+}
+
+.carousel-slider{
+    display: flex;
+    animation-name: sliding-carousel;
+    animation-duration: 200s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear; }
+
+.carousel-slider img{
+    width: 250px; 
+    height: 45vh;
+    margin-top: 0;
+    margin-bottom:0;
+    margin-left: 5px;
+    margin-right:5px;
+    object-fit: cover;
+}
+
+@keyframes sliding-carousel {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%); 
+    }
+}
+
+
+
+/* ==========================================================================
+   Hobbies end
+   ========================================================================== */
+
+
+
+
+
+
+/* ==========================================================================
+   Certidicates start
+   ========================================================================== */
+
+
+.certificates-content{
+    margin:50px;
+}
+.certificates-content h2{
+    font-size: 60px;
+    line-height: 1;
+    text-align: center;
+}
+
+
+.certificate-pics{
+    height: 300px;
+    width: 300px;
+    border-radius:10px;
+    border-color: black;
+    border-width: 5px;
+    padding:20px;
+}
+
+.container1{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+
+.container-certificates{
+    width:30%;
+    text-align: center;
+    margin:15px;
+}
+
+
+.certificate-pics:hover {
+    transform: scale(1.4)}
+
+
+/* ==========================================================================
+  Certificates end
+   ========================================================================== */
